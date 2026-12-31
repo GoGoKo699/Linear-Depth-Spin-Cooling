@@ -1,0 +1,24 @@
+# Linear-depth spin cooling
+
+Can a line of warm qubits cool one of its own spins exponentially well?
+
+A modular counter started in an unknown state reports a shifted weight. Test the offset
+before the addition and the shifted result afterwards. Two conditional rotations give a
+flip precisely when both tests hold. The uncertainty can then be confined to a narrow
+band of weights around half filling.
+
+Exact controlled phases and arbitrary nearest-neighbor gates are allowed. No bath, new
+qubit, clean input, intermediate measurement or reset enters the construction.
+
+- [Overview and result](README.md)
+- [Assumptions and example](science/README.md)
+- [The unrestricted benchmark and the depth lower bound](science/limit.md)
+- [How to compare a weight using an uninitialized register](science/comparator.md)
+- [Thirty questions, dependencies and background reading](learning/README.md)
+- [Prior work and comparisons](references/README.md)
+- [Bibliographic entries](references/bibliography.bib)
+- [Reproduction and numerical tolerances](verification/README.md)
+- [Executable checks](verification/check.py)
+
+Test all five-bit offsets and both target values with explicit Fourier and rotation
+matrices.
